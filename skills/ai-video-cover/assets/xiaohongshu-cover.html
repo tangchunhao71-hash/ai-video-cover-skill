@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>小红书 AI 视频封面起稿 · 3:4</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; overflow: hidden; }
+  body { font-family: system-ui, "Microsoft YaHei", sans-serif; color: #192a44; }
+  .cover {
+    position: relative;
+    width: 1080px; height: 1440px; overflow: hidden;
+    background:
+      radial-gradient(ellipse at 95% 12%, #ebe2ff, transparent 53%),
+      radial-gradient(ellipse at 4% 95%, #e3efff, transparent 52%),
+      #fbfaff;
+  }
+  .heading { position: absolute; top: 7%; left: 7.5%; right: 7.5%; }
+  h1 { margin: 0; font-size: 153px; font-weight: 900; letter-spacing: .014em; line-height: 1.13; }
+  h1 span { display: block; white-space: nowrap; }
+  h1 mark {
+    padding: 0 7px 4px;
+    color: #5140a7;
+    background: linear-gradient(transparent 74%, #ffdf82 74%, #ffdf82 96%, transparent 96%);
+  }
+  .extra-tools { margin: 0 0 24px; font-size: 31px; font-weight: 700; color: #465678; }
+  .detail { margin: 38px 0 0; font-size: 41px; font-weight: 650; color: #425a7d; }
+  .window {
+    position: absolute; left: 6.6%; top: 45%; width: 87%; height: 47%;
+    overflow: hidden; border: 2px solid #d4dbef; border-radius: 34px; background: #fcfdff;
+    box-shadow: 0 29px 59px -29px #4e5d8a84;
+    transform: rotate(-1.35deg);
+  }
+  .header {
+    position: relative; display: grid; place-items: center; height: 73px;
+    background: #eff0fa; border-bottom: 2px solid #e1e4f4;
+    color: #3d5073; font-size: 32px; font-weight: 700;
+  }
+  .dots { position: absolute; left: 29px; display: flex; gap: 11px; }
+  .dots i { width: 15px; height: 15px; border-radius: 50%; background: #f4878b; }
+  .dots i:nth-child(2) { background: #f4ca72; }
+  .dots i:nth-child(3) { background: #7cc68c; }
+  .inside { padding: 34px 37px; }
+  .flow { display: grid; grid-template-columns: 1fr 31px 1fr 31px 1fr; align-items: center; }
+  .node {
+    min-height: 113px; padding: 15px 17px; border: 1px solid #dce1f3;
+    border-radius: 17px; background: white; font-size: 30px; font-weight: 750;
+  }
+  .node small { display: block; margin-top: 4px; color: #4b5e7d; font-size: 26px; }
+  .arrow { text-align: center; color: #6353ae; font-size: 29px; font-weight: 750; }
+  .proof {
+    margin-top: 28px; padding: 30px; border: 1px solid #dedaf1; border-radius: 22px;
+    background: linear-gradient(140deg, #f6f1ff, #eef6ff);
+  }
+  .proof h2 { margin: 0 0 17px; color: #3a3178; font-size: 40px; }
+  .proof p { margin: 12px 0 0; font-size: 32px; line-height: 1.4; font-weight: 650; }
+  .proof strong { color: #292558; }
+  .portrait {
+    position: absolute; right: 4%; bottom: 4.5%; width: 38%; height: 31%;
+    object-fit: contain; object-position: right bottom;
+  }
+</style>
+<main class="cover">
+  <div class="heading">
+    <p class="extra-tools">本地 Markdown</p>
+    <h1><span>复盘会议</span><span><mark>接着做</mark></span></h1>
+    <p class="detail">把已定事项交给执行助手</p>
+  </div>
+  <section class="window" aria-label="虚构流程示例">
+    <header class="header"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>流程示例 · 会议交接</header>
+    <div class="inside">
+      <div class="flow">
+        <div class="node">讨论助手<small>整理会议</small></div>
+        <span class="arrow" aria-hidden="true">›</span>
+        <div class="node">资料库<small>保存决定</small></div>
+        <span class="arrow" aria-hidden="true">›</span>
+        <div class="node">执行助手<small>接手下一步</small></div>
+      </div>
+      <div class="proof">
+        <h2>交接单示例</h2>
+        <p><strong>已确定</strong>　先恢复导出</p>
+        <p><strong>下一步</strong>　跑一次导出，检查文件</p>
+      </div>
+    </div>
+  </section>
+  <!-- 有授权的作者头像可放在此处：<img class="portrait" src="portrait.png" alt="作者形象"> -->
+</main>
+</html>
