@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN" data-aspect="4x3">
+<meta charset="utf-8">
+<title>B 站封面排版起稿</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  .cover {
+    position: relative;
+    width: 1200px; height: 900px;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 85% 10%, #ebe4ff, transparent 60%), #f9fbff;
+    color: #192a44;
+    font-family: system-ui, "Microsoft YaHei", sans-serif;
+  }
+  .heading {
+    position: absolute;
+    left: 6%; top: 25%; width: 34%;
+    z-index: 1;
+  }
+  .tools, .detail { color: #3d526d; font-size: 30px; font-weight: 650; line-height: 1.4; }
+  .tools { margin-bottom: 22px; }
+  .detail { margin-top: 34px; }
+  h1 { margin: 0; font-size: 85px; font-weight: 900; line-height: 1.2; letter-spacing: .02em; }
+  h1 span { display: block; white-space: nowrap; }
+  h1 mark {
+    background: linear-gradient(transparent 73%, #ffde7c 73%, #ffde7c 93%, transparent 93%);
+    color: #5243a9;
+  }
+  .window {
+    position: absolute;
+    top: 8.5%; right: 5%; width: 54%; height: 83%;
+    overflow: hidden;
+    border: 2px solid #d5dcf0; border-radius: 30px;
+    background: #fff;
+    box-shadow: 0 25px 55px -25px #54678677;
+    transform: rotate(-1.25deg);
+  }
+  .bar {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10%;
+    background-color: #f0f3fc;
+    border-bottom: 2px solid #e4e8f4;
+    color: #405679; font-size: 28px; font-weight: 650;
+  }
+  .dots { position: absolute; left: 26px; display: flex; gap: 10px; }
+  .dots i { width: 14px; height: 14px; border-radius: 50%; background: #f6858b; }
+  .dots i:nth-child(2) { background: #f3c96c; }
+  .dots i:nth-child(3) { background: #7ac58e; }
+  .evidence { padding: 6%; }
+  .evidence h2 { margin: 0 0 12px; color: #5144a3; font-size: 25px; }
+  .evidence p { margin: 0; font-size: 33px; line-height: 1.42; font-weight: 700; }
+  .result { margin-top: 28px; padding: 24px; border-radius: 20px; background: #f2f1fd; }
+  /* Optional authorized transparent image. Keep its occupied pixels clear of the proof. */
+  .portrait { position: absolute; right: 5%; bottom: 5%; width: 26%; height: 32%; object-fit: contain; object-position: bottom right; }
+  [data-aspect="16x9"] .cover { width: 1280px; height: 720px; }
+  [data-aspect="16x9"] .heading { top: 21%; }
+  [data-aspect="16x9"] .tools { margin-bottom: 17px; }
+  [data-aspect="16x9"] .detail { margin-top: 25px; }
+  [data-aspect="16x9"] .evidence { padding: 5%; }
+</style>
+<main class="cover">
+  <div class="heading">
+    <p class="tools">本地 Markdown</p>
+    <h1><span>换个 AI</span><span><mark>接续任务</mark></span></h1>
+    <p class="detail">用一张交接单带走上下文</p>
+  </div>
+  <section class="window" aria-label="排版用虚构示例">
+    <header class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>排版示例 · notes.md</header>
+    <div class="evidence">
+      <h2>交接单</h2>
+      <p>已决定先恢复导出</p>
+      <div class="result">
+        <h2>下一步</h2>
+        <p>核对导出结果，再补搜索</p>
+      </div>
+    </div>
+  </section>
+  <!-- Optional: <img class="portrait" src="portrait.png" alt="作者形象"> -->
+</main>
+<script>
+  if (new URLSearchParams(location.search).get("aspect") === "16x9") {
+    document.documentElement.dataset.aspect = "16x9";
+  }
+</script>
+</html>
